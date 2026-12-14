@@ -5216,3 +5216,35 @@ Aapka mobile SIM aaj deactivate hone wala hai. Network chalu rakhne ke liye tura
 "तुमचे बँक खाते आज बंद होणार आहे. खाते सुरू ठेवण्यासाठी त्वरित OTP सांगा, अन्यथा तुमचे खाते कायमचे ब्लॉक होईल. http://xyz-bank-help.example",spam,Marathi,own
 "तुमच्या नावावर कुरिअर आले आहे, पण पत्ता चुकीचा असल्यामुळे पार्सल थांबवले आहे. २४ तासांत डिलिव्हरी फी भरा: http://xyz-courier-track.example",spam,Marathi,own
 अभिनंदन! तुम्हाला लकी ड्रॉमध्ये नवीन मोबाईल जिंकण्याची संधी मिळाली आहे. बक्षीस मिळवण्यासाठी आजच प्रोसेसिंग फी भरा: http://xyz-prize-win.example,spam,Marathi,own
+मैं बैंक कर्मचारी बोल रहा हूं। आपका खाता बंद होने वाला है। तुरंत अपना OTP बताइए।,spam,Hindi,own
+आपके नाम पर लॉटरी निकली है। इनाम पाने के लिए आज ही प्रोसेसिंग फीस जमा करें।,spam,Hindi,own
+आपका बिजली कनेक्शन बकाया बिल के कारण आज रात काट दिया जाएगा। तुरंत भुगतान करें।,spam,Hindi,own
+आपका ATM कार्ड बंद होने वाला है। कार्ड चालू रखने के लिए अपना PIN बताएं।,spam,Hindi,own
+आपकी नौकरी का चयन हो गया है। ऑफर पाने के लिए तुरंत सिक्योरिटी डिपॉजिट भेजें।,spam,Hindi,own
+मैं पुलिस विभाग से बोल रहा हूं। आपके खिलाफ केस दर्ज है। गिरफ्तारी से बचने के लिए पैसे भेजें।,spam,Hindi,own
+आपका पार्सल रोक दिया गया है। डिलीवरी पाने के लिए अभी अतिरिक्त शुल्क जमा करें।,spam,Hindi,own
+आपका बिजली बिल बन गया है। भुगतान के लिए आधिकारिक वेबसाइट https://www.mahadiscom.in पर जाएं।,ham,Hindi,own
+कृपया अपना OTP किसी अनजान व्यक्ति के साथ साझा न करें। बैंक कभी भी फोन पर OTP नहीं मांगता।,ham,Hindi,own
+आपकी ट्रेन टिकट बुकिंग सफल रही। PNR की जानकारी https://www.irctc.co.in पर देखें।,ham,Hindi,own
+आपका बैंक स्टेटमेंट तैयार है। इसे आधिकारिक बैंक ऐप से डाउनलोड कर सकते हैं।,ham,Hindi,own
+आपका मोबाइल रिचार्ज सफल रहा। प्लान की जानकारी अपने टेलीकॉम ऐप में देखें।,ham,Hindi,own
+आपका आधार अपडेट अनुरोध प्राप्त हो गया है। स्थिति https://uidai.gov.in पर जांचें।,ham,Hindi,own
+आपकी परीक्षा का हॉल टिकट कॉलेज पोर्टल पर उपलब्ध है। लॉगिन करके डाउनलोड करें।,ham,Hindi,own
+"Sir main bank se bol raha hoon, aapka account suspend hone wala hai. Abhi OTP share karo.",spam,Hinglish,own
+Aapka parcel customs mein ruk gaya hai. Delivery ke liye extra charges abhi pay karo.,spam,Hinglish,own
+Congratulations! Aapne smartphone jeeta hai. Prize claim karne ke liye registration fee bhejo.,spam,Hinglish,own
+Aapka SIM card band hone wala hai. KYC complete karne ke liye apni personal details batao.,spam,Hinglish,own
+Aapko government job mili hai. Appointment letter ke liye refundable deposit jama karo.,spam,Hinglish,own
+Aapke naam par police complaint hai. Case cancel karne ke liye turant paise transfer karo.,spam,Hinglish,own
+Your payment was successful. Aap apni transaction history official bank app mein check kar sakte hain.,ham,Hinglish,own
+Aapka mobile recharge successfully complete ho gaya hai. Validity apne operator ke official app mein check karein.,ham,Hinglish,own
+"Please kisi ke saath OTP share mat karein, chahe woh bank employee hone ka claim kare.",ham,Hinglish,own
+Aapka college assignment submit ho gaya hai. Submission status student portal par available hai.,ham,Hinglish,own
+Your order has been delivered. Aap apne shopping app mein delivery details check kar sakte hain.,ham,Hinglish,own
+Aapka exam timetable upload ho gaya hai. Official college website https://example.edu par check karein.,ham,Hinglish,own
+मी बँकेतून बोलत आहे. तुमचे खाते आज बंद होणार आहे. लगेच OTP सांगा.,spam,Marathi,own
+तुम्हाला सरकारी नोकरी मिळाली आहे. नियुक्तीपत्र मिळवण्यासाठी त्वरित पैसे भरा.,spam,Marathi,own
+तुमचे वीज बिल थकीत आहे. आजच पैसे भरले नाहीत तर वीजपुरवठा बंद केला जाईल.,spam,Marathi,own
+कृपया तुमचा OTP कोणालाही सांगू नका. बँक कधीही फोनवर OTP विचारत नाही.,ham,Marathi,own
+तुमचे वीज बिल तयार झाले आहे. अधिकृत वेबसाइट https://www.mahadiscom.in वर बिल भरू शकता.,ham,Marathi,own
+तुमची परीक्षा अर्ज प्रक्रिया पूर्ण झाली आहे. अर्जाची स्थिती अधिकृत कॉलेज पोर्टलवर तपासा.,ham,Marathi,own
