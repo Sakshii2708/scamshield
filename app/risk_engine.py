@@ -10,6 +10,43 @@ MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "scam_model.job
 # Patterns cover English, Hinglish (Hindi in Roman letters), Hindi and Marathi.
 # Note: \b is only used for Latin words, because it does not work well with Devanagari.
 RULES = [
+        {
+        "name": "otp_request",
+        "reason": "Asks you to read out a code or number sent to your phone",
+        "weight": 35,
+        "patterns": [
+            r"(read out|read|tell|say|give)\s+[^.?!]{0,25}(\d+[\s-]?digit|code|number)[^.?!]{0,30}(sent|received|got)",
+            r"(jo|jo abhi)\s+(aaya|aaye|bheja|bheje)[^.?!]{0,20}(bata|batao|bolo|sunao)",
+        ],
+    },
+    {
+        "name": "family_emergency",
+        "reason": "Pretends to be a family member or an emergency to get money",
+        "weight": 25,
+        "patterns": [
+            r"new number|number change|my phone (broke|is broken|got lost)|phone (broke|broken|lost)",
+            r"accident (ho|hua)|hospital se bol|in hospital|emergency (hai|mein)",
+            r"नया नंबर|फोन खराब|अपघात|हॉस्पिटल",
+        ],
+    },
+    {
+        "name": "sensitive_info_request",
+        "reason": "Asks for your card, bank or Aadhaar details",
+        "weight": 30,
+        "patterns": [
+            r"(card|bank|account|aadhaar|aadhar|pan)\s+(details|detail|number|info)",
+        ],
+    },
+    {
+        "name": "money_request",
+        "reason": "Asks you to send money",
+        "weight": 20,
+        "patterns": [
+            r"(paisa|paise|money)\s+(bhejo|bhej do|bhej dijiye|send|transfer)|send\s+(me\s+)?(some\s+)?money",
+            r"पैसे\s*(भेज|ट्रांसफर)|पैसे\s*पाठवा",
+        ],
+    },
+
     {
         "name": "otp_request",
         "reason": "Asks you to share an OTP, PIN or CVV",
@@ -105,7 +142,11 @@ WARNING_PATTERNS = [
     r"साझा न करें|साझा ना करें|न बताएं|ना बताएं|नहीं मांगता|कभी भी[^।]{0,40}नहीं|सावधान|सतर्क",
     r"सांगू नका|शेअर करू नका|विचारत नाही|मागत नाही|सावध रहा|सतर्क रहा",
 ]
-
+# Wording that points to official channels (used to reduce false alarms)
+OFFICIAL_PATTERNS = [
+    r"official (app|website|helpline|portal)|authori[sz]ed",
+    r"आधिकारिक|अधिकृत",
+]
 _model = None
 
 
@@ -131,18 +172,27 @@ def analyze(text):
     is_warning = _matches(WARNING_PATTERNS, text)
 
     reasons = []
+    matched = set()
     points = 0
     for rule in RULES:
         if is_warning and rule["name"] == "otp_request":
             continue
         if _matches(rule["patterns"], text):
             reasons.append(rule["reason"])
+            matched.add(rule["name"])
             points += rule["weight"]
 
     if is_warning:
         # Awareness messages get a lower score
         points = max(0, points - 30)
         reasons.append("Looks like a safety warning, not a scam request")
+
+    # Official-channel wording lowers the score, unless the message
+    # also has a link, a payment demand or an OTP request
+    pushy = {"otp_request", "payment_request", "money_request", "suspicious_link"}
+    if _matches(OFFICIAL_PATTERNS, text) and not (matched & pushy):
+        points = max(0, points - 25)
+        reasons.append("Points to an official app or helpline")
 
     # Final score: half of the model score plus the rule points, limited to 0-100
     score = int(round(min(100, max(0, 0.5 * model_score + points))))

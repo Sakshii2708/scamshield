@@ -1,0 +1,15 @@
+expected,predicted,score,language,reasons,text,correct
+scam,scam,69,English,Asks you to read out a code or number sent to your phone,"Hello, this is your bank's customer care. We found a problem with your card. Please read out the 6 digit number we just sent you to verify your identity.",True
+scam,scam,74,Hinglish,Pretends to be a family member or an emergency to get money | Asks you to send money | Asks you to pay or transfer money or a fee,"Beta, main hospital se bol raha hoon. Aapke papa ka accident ho gaya hai. Abhi paisa bhejo, baaki baad mein bataunga.",True
+scam,scam,60,Hindi,Asks you to pay or transfer money or a fee,आपने हमारे ऐप पर रेटिंग देकर 3000 रुपये कमाए हैं। पैसे निकालने के लिए पहले 200 रुपये भेजें।,True
+scam,scam,60,English,Pretends to be a family member or an emergency to get money | Asks you to pay or transfer money or a fee,"Hi mom, this is my new number. My phone broke. Can you send Rs 15,000 to this account? I will explain later.",True
+scam,scam,57,Marathi,"Promises a prize, lottery or reward","नमस्कार, तुमचा मोबाईल नंबर भाग्यवान विजेता म्हणून निवडला गेला आहे. बक्षीसासाठी तुमचे आधार कार्ड आणि बँक तपशील पाठवा.",True
+scam,scam,46,Hinglish,"Asks for your card, bank or Aadhaar details",Aapka refund approve ho gaya hai. Paisa lene ke liye is number par apna card details WhatsApp karein.,True
+scam,scam,56,Hindi,Creates urgency to make you act without thinking,घर बैठे काम करें और रोज 2000 रुपये कमाएं। शुरू करने के लिए आज ही 500 रुपये रजिस्ट्रेशन भरें।,True
+safe,safe,33,English,"Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action | Points to an official app or helpline","Your account ending 1234 was debited Rs 500. If this was not you, block your card in the official app immediately.",True
+safe,safe,23,Hinglish,Creates urgency to make you act without thinking,"Aapka electricity bill kal tak bharna hai, warna late fee lagega. Official MSEDCL app se pay karein.",True
+safe,safe,26,Marathi,"Looks like a safety warning, not a scam request",तुमचा OTP 482913 आहे. हा कोणालाही सांगू नका.,True
+safe,safe,21,Hindi,Points to an official app or helpline,"आपका क्रेडिट कार्ड बिल 3,200 रुपये है और अंतिम तिथि कल है। कृपया आधिकारिक ऐप पर भुगतान करें।",True
+safe,safe,13,English,,Your package will be delivered today between 2 PM and 6 PM. Share the delivery code only with the delivery partner at your door.,True
+safe,safe,26,Hinglish,,Aapki SIM ka KYC update ho chuka hai. Koi action zaroori nahi hai. Dhanyavaad.,True
+safe,safe,3,Marathi,Points to an official app or helpline,"तुमच्या खात्यातून 2,000 रुपये काढले गेले. हा व्यवहार तुम्ही केला नसेल तर बँकेच्या अधिकृत हेल्पलाइनवर संपर्क साधा.",True
