@@ -12,6 +12,34 @@ MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "scam_model.job
 RULES = [
         {
         "name": "otp_request",
+        "reason": "Asks you to enter or tell your UPI PIN",
+        "weight": 40,
+        "patterns": [
+            r"(upi\s*)?pin\s+(enter|dalo|daalo|likho|type|batao|bataiye|batayein|bhejo)",
+            r"(enter|type|put)\s+(your\s+)?(upi\s*)?pin",
+            r"(upi\s*)?(pin|पिन)\s*(बताएं|बताइए|बताओ|डालें|दर्ज|सांगा|टाका)",
+        ],
+    },
+    {
+        "name": "qr_scan",
+        "reason": "Asks you to scan a QR code to receive money",
+        "weight": 25,
+        "patterns": [
+            r"scan\s+(the\s+|this\s+|a\s+)?qr|qr\s*(code)?\s*scan",
+            r"क्यूआर|QR\s*कोड\s*स्कैन",
+        ],
+    },
+    {
+        "name": "payment_request",
+        "reason": "Asks you to pay a charge or fee in advance",
+        "weight": 25,
+        "patterns": [
+            r"(security|processing|activation|insurance|gst)\s+(charges?|fees?|amount)",
+            r"charges?\s+(transfer|jama|bharo|bhar|pay)",
+        ],
+    },
+        {
+        "name": "otp_request",
         "reason": "Asks you to read out a code or number sent to your phone",
         "weight": 35,
         "patterns": [
@@ -75,7 +103,7 @@ RULES = [
         "patterns": [
             r"block(ed)?|suspend(ed)?|deactivat|disconnect|arrest|warrant|legal action|penalty|will be cut|permanently|freeze|frozen|jurmana",
             r"block ho|band ho|kat jayega|kat jaayega|giraftar",
-            r"बंद हो|ब्लॉक|गिरफ्तार|वारंट|जुर्माना|कट जाएगा|कनेक्शन कट",
+            r"बंद हो|बंद किया|बंद कर|ब्लॉक|गिरफ्तार|वारंट|जुर्माना|कट जाएगा|कनेक्शन कट",
             r"अटक|वॉरंट|दंड|कापले जाईल|कापला जाईल",
         ],
     },
@@ -138,7 +166,7 @@ RULES = [
 # Phrases that show the message is a safety warning (for example "never share your OTP")
 WARNING_PATTERNS = [
     r"do not share|don'?t share|never share|never asks?|will never ask|beware|stay alert|be careful",
-    r"share na karein|na karein|mat batao|mat bataiye|kabhi (bhi )?(aapse )?(otp )?nahi (maangta|poochta|mangta)|savdhan",
+     r"share na karein|na karein|mat batao|mat bataiye|mat dein|mat do\b|na dein|unknown caller|kabhi (bhi )?(aapse )?(otp )?nahi (maangta|poochta|mangta)|savdhan",
     r"साझा न करें|साझा ना करें|न बताएं|ना बताएं|नहीं मांगता|कभी भी[^।]{0,40}नहीं|सावधान|सतर्क",
     r"सांगू नका|शेअर करू नका|विचारत नाही|मागत नाही|सावध रहा|सतर्क रहा",
 ]
@@ -177,7 +205,7 @@ def analyze(text):
     for rule in RULES:
         if is_warning and rule["name"] == "otp_request":
             continue
-        if _matches(rule["patterns"], text):
+          if rule["name"] not in matched and _matches(rule["patterns"], text
             reasons.append(rule["reason"])
             matched.add(rule["name"])
             points += rule["weight"]

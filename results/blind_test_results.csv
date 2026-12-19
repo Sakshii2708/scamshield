@@ -1,0 +1,16 @@
+expected,predicted,score,language,reasons,text,correct
+scam,safe,36,Hinglish,,Aapka UPI refund pending hai. Refund receive karne ke liye QR code scan karke apna UPI PIN enter karein.,False
+scam,scam,74,Hindi,"Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action",आपके बिजली बिल का भुगतान अपडेट नहीं हुआ है। कनेक्शन कटने से बचाने के लिए तुरंत भुगतान करें।,True
+scam,scam,58,Marathi,Asks you to pay or transfer money or a fee,तुमचे कर्ज मंजूर झाले आहे. रक्कम मिळवण्यासाठी आधी प्रोसेसिंग फी भरा.,True
+scam,scam,56,Hinglish,"Threatens to block your account, cut service or take legal action",Main KYC department se bol raha hoon. Aapki verification fail ho gayi hai. Account block hone se pehle details confirm karo.,True
+scam,scam,53,Hindi,Creates urgency to make you act without thinking,आपके खाते में रिफंड भेजने के लिए QR कोड स्कैन करना जरूरी है। अभी स्कैन करें।,True
+scam,scam,75,Marathi,"Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action",तुमच्या वीज बिलामध्ये थकबाकी दाखवत आहे. आजच पैसे भरले नाहीत तर कनेक्शन बंद होईल.,True
+scam,safe,33,Hinglish,,Instant loan approve ho gaya hai. Loan activate karne ke liye pehle security charges transfer karo.,False
+scam,safe,39,Hindi,,आपका UPI अकाउंट संदिग्ध गतिविधि के कारण बंद किया जा रहा है। इसे चालू रखने के लिए अपना PIN बताएं।,False
+safe,safe,9,Hindi,"Looks like a safety warning, not a scam request",बैंक की सुरक्षा के लिए मोबाइल ऐप में लॉगिन अलर्ट चालू रखें और अपना OTP किसी के साथ साझा न करें।,True
+safe,safe,37,Hinglish,"Threatens to block your account, cut service or take legal action","Agar aapka bank account block ho jata hai, toh verification ke liye khud bank ki official branch visit karein.",True
+safe,safe,1,Marathi,Points to an official app or helpline,बँकेच्या अधिकृत ॲपमध्ये OTP वापरून लॉगिन केल्यानंतर व्यवहारांची माहिती तपासता येते.,True
+safe,safe,1,Hindi,Points to an official app or helpline,बैंक ने आपकी चेकबुक जारी कर दी है। इसकी डिलीवरी की जानकारी आधिकारिक बैंक ऐप में देख सकते हैं।,True
+safe,scam,47,Hinglish,"Threatens to block your account, cut service or take legal action",Your bank has received your address update request. Account block hone se bachane ke liye kisi unknown caller ko details mat dein.,False
+safe,safe,5,Marathi,Points to an official app or helpline,तुमच्या बँक खात्यावरील व्यवहारांची सूचना मोबाईलवर मिळवण्यासाठी अधिकृत बँक ॲपमध्ये नोटिफिकेशन सुरू करा.,True
+safe,safe,3,Hinglish,,Electricity bill payment received successfully. Aap apni receipt official electricity portal par check kar sakte hain.,True
