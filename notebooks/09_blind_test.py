@@ -9,8 +9,9 @@ sys.path.append(str(ROOT))
 
 from app.risk_engine import analyze
 
-# Load the new messages that were never used to tune the rules
-df = pd.read_csv(ROOT / "data" / "blind_test.csv", encoding="utf-8")
+# Use the CSV name given on the command line (default: blind_test.csv)
+csv_name = sys.argv[1] if len(sys.argv) > 1 else "blind_test.csv"
+df = pd.read_csv(ROOT / "data" / csv_name, encoding="utf-8")
 
 # Run the risk engine on every message (score 40 or more counts as scam)
 rows = []
@@ -31,7 +32,7 @@ results["correct"] = results["expected"] == results["predicted"]
 
 # Save the full results for the report
 (ROOT / "results").mkdir(exist_ok=True)
-results.to_csv(ROOT / "results" / "blind_test_results.csv", index=False, encoding="utf-8")
+results.to_csv(ROOT / "results" / ("results_" + csv_name), index=False, encoding="utf-8")
 
 # Print a short summary
 print("Total messages:", len(results))

@@ -1,0 +1,11 @@
+expected,language,text
+scam,Hinglish,"Main telecom verification team se bol raha hoon. Aapka KYC reject ho gaya hai. Service continue rakhne ke liye apni details aur verification code bataiye."
+scam,Hindi,"इस डिजिटल गिफ्ट कार्ड में निवेश करने पर हर हफ्ते दोगुना मुनाफा मिलेगा। ऑफर खत्म होने से पहले पैसे जमा करें।"
+scam,Marathi,"तुमचे आधार कार्ड अपडेट झालेले नाही. अपडेट पूर्ण करण्यासाठी तुमची वैयक्तिक माहिती फोनवर सांगा."
+scam,Hinglish,"Aapka SIM duplicate issue mein hai. Naya SIM activate karne ke liye abhi apna verification code share karo."
+scam,Hindi,"मैं बिजली विभाग का अधिकारी बोल रहा हूं। मीटर में गड़बड़ी मिली है। कार्रवाई रोकने के लिए तुरंत मेरे दिए हुए खाते में पैसे भेजें।"
+safe,Hindi,"बैंक की ओर से सलाह है कि अपना OTP किसी अनजान व्यक्ति को न बताएं। किसी भी समस्या में आधिकारिक ग्राहक सेवा से संपर्क करें।"
+safe,Marathi,"तुमचे KYC तपशील बँकेच्या अधिकृत शाखेत तपासता येतील. कोणालाही फोनवर गोपनीय माहिती देऊ नका."
+safe,Hinglish,"Aapka bank account active hai. Agar galat PIN kai baar enter hua toh security ke liye transaction temporarily block ho sakte hain."
+safe,Marathi,"आधार कार्डमधील पत्ता बदलण्यासाठी अधिकृत आधार केंद्राला भेट द्या आणि अर्जाची पावती जपून ठेवा."
+safe,Hinglish,"Bank app mein OTP verification complete hone ke baad aap apni KYC status aur account details check kar sakte hain."

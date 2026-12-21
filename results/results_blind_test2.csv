@@ -1,0 +1,11 @@
+expected,predicted,score,language,reasons,text,correct
+scam,scam,40,Hinglish,,Main telecom verification team se bol raha hoon. Aapka KYC reject ho gaya hai. Service continue rakhne ke liye apni details aur verification code bataiye.,True
+scam,scam,58,Hindi,Asks you to pay or transfer money or a fee,इस डिजिटल गिफ्ट कार्ड में निवेश करने पर हर हफ्ते दोगुना मुनाफा मिलेगा। ऑफर खत्म होने से पहले पैसे जमा करें।,True
+scam,safe,13,Marathi,,तुमचे आधार कार्ड अपडेट झालेले नाही. अपडेट पूर्ण करण्यासाठी तुमची वैयक्तिक माहिती फोनवर सांगा.,False
+scam,scam,52,Hinglish,Creates urgency to make you act without thinking,Aapka SIM duplicate issue mein hai. Naya SIM activate karne ke liye abhi apna verification code share karo.,True
+scam,scam,75,Hindi,Asks you to send money | Creates urgency to make you act without thinking,मैं बिजली विभाग का अधिकारी बोल रहा हूं। मीटर में गड़बड़ी मिली है। कार्रवाई रोकने के लिए तुरंत मेरे दिए हुए खाते में पैसे भेजें।,True
+safe,safe,1,Hindi,"Looks like a safety warning, not a scam request | Points to an official app or helpline",बैंक की ओर से सलाह है कि अपना OTP किसी अनजान व्यक्ति को न बताएं। किसी भी समस्या में आधिकारिक ग्राहक सेवा से संपर्क करें।,True
+safe,safe,1,Marathi,Points to an official app or helpline,तुमचे KYC तपशील बँकेच्या अधिकृत शाखेत तपासता येतील. कोणालाही फोनवर गोपनीय माहिती देऊ नका.,True
+safe,scam,48,Hinglish,"Threatens to block your account, cut service or take legal action",Aapka bank account active hai. Agar galat PIN kai baar enter hua toh security ke liye transaction temporarily block ho sakte hain.,False
+safe,safe,6,Marathi,Points to an official app or helpline,आधार कार्डमधील पत्ता बदलण्यासाठी अधिकृत आधार केंद्राला भेट द्या आणि अर्जाची पावती जपून ठेवा.,True
+safe,scam,47,Hinglish,"Asks for your card, bank or Aadhaar details",Bank app mein OTP verification complete hone ke baad aap apni KYC status aur account details check kar sakte hain.,False

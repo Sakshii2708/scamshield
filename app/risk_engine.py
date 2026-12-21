@@ -62,7 +62,9 @@ RULES = [
         "reason": "Asks for your card, bank or Aadhaar details",
         "weight": 30,
         "patterns": [
-            r"(card|bank|account|aadhaar|aadhar|pan)\s+(details|detail|number|info)",
+            r"\b(send|share|give|tell|provide|whatsapp|bhej\w*|bata\w*|dijiye|dein|do)\b\s+[^.?!]{0,30}\b(card|bank|account|aadhaar|aadhar|pan)\s+(details|detail|number|info)",
+            r"\b(card|bank|account|aadhaar|aadhar|pan)\s+(details|detail|number|info)\b[^.?!]{0,25}\b(bhej\w*|bata\w*|send|share|whatsapp|do|dein)\b",
+            r"(आधार|वैयक्तिक|व्यक्तिगत|निजी)[^।\.]{0,25}(माहिती|जानकारी|तपशील)[^।\.]{0,25}(सांगा|बताएं|बताइए|बताओ|पाठवा|भेजें|भेजिए)"
         ],
     },
     {
@@ -72,7 +74,7 @@ RULES = [
         "patterns": [
             r"(paisa|paise|money)\s+(bhejo|bhej do|bhej dijiye|send|transfer)|send\s+(me\s+)?(some\s+)?money",
             r"पैसे\s*(भेज|ट्रांसफर)|पैसे\s*पाठवा",
-        ],
+        ], 
     },
 
     {
@@ -205,7 +207,7 @@ def analyze(text):
     for rule in RULES:
         if is_warning and rule["name"] == "otp_request":
             continue
-          if rule["name"] not in matched and _matches(rule["patterns"], text
+        if rule["name"] not in matched and _matches(rule["patterns"], text):
             reasons.append(rule["reason"])
             matched.add(rule["name"])
             points += rule["weight"]
