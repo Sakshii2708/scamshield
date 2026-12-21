@@ -7,6 +7,16 @@ from sklearn.svm import LinearSVC
 
 # 1. Load the combined dataset as plain numpy arrays
 df = pd.read_csv("data/dataset.csv", encoding="utf-8")
+
+
+
+# Add the template-generated rows to the training data only
+
+import os
+if os.path.exists("data/synthetic.csv"):
+    synthetic = pd.read_csv("data/synthetic.csv", encoding="utf-8")
+    df = pd.concat([df, synthetic], ignore_index=True)
+    print("Training rows:", len(df), "(including synthetic rows)")
 texts = df["text"].to_numpy(dtype=object)
 y = df["label"].to_numpy(dtype=object)
 
