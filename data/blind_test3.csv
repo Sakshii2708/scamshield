@@ -1,0 +1,36 @@
+expected	language	text				
+scam	Marathi	तुमची ऑनलाइन मुलाखत निवडली आहे. नोकरी पक्की करण्यासाठी आजच नोंदणी शुल्क भरा, नाहीतर संधी रद्द होईल.				
+scam	Marathi	तुम्हाला कंपनीकडून मोफत गिफ्ट कार्ड मिळाले आहे. बक्षीस घेण्यासाठी या लिंकवर तुमची माहिती भरा.				
+scam	Marathi	तुमच्या क्रिप्टो वॉलेटमध्ये मोठा नफा जमा झाला आहे. पैसे काढण्यासाठी आधी पडताळणी फी पाठवा.				
+scam	Marathi	तुमच्या विम्याचा रिफंड मंजूर झाला आहे. रक्कम मिळवण्यासाठी बँक तपशील आणि कार्डची माहिती लगेच पाठवा.				
+scam	Hindi	आपका SIM बंद होने वाला है। नंबर चालू रखने के लिए अभी अपनी निजी जानकारी और OTP बताइए।				
+scam	Hindi	घर बैठे पक्की नौकरी और रोज़ कमाई का मौका! इंटरव्यू से पहले refundable security deposit जमा करें।				
+scam	Hinglish	Congrats! Aapka gift card select hua hai, claim karne ke liye link kholo aur payment details submit karo.				
+scam	English	Your insurance refund is waiting. Pay a small release charge now to receive the full amount today.				
+safe	Marathi	मला नोकरीच्या मुलाखतीचा ईमेल आला आहे; कंपनीची अधिकृत वेबसाइट तपासून मगच उत्तर देईन.				
+safe	Marathi	मी माझा OTP कोणालाही सांगत नाही आणि संशयास्पद कॉल आल्यास नंबर ब्लॉक करतो.				
+safe	Hindi	बैंक ने KYC अपडेट करने को कहा है, इसलिए मैं सीधे शाखा में जाकर जानकारी की पुष्टि करूँगा।				
+safe	Hinglish	Mere bank ka message aaya tha, but maine app khud open karke transaction status check kiya.				
+safe	English	I never share my OTP over the phone, even when someone claims to be calling from the bank.				
+safe	English	I received a gift card from my friend and redeemed it through the store's official app.		
+expected,language,text
+scam,Marathi,"तुमचे वीज बिल थकले आहे. आजच पैसे भरले नाहीत तर कनेक्शन कट केले जाईल. पेमेंटसाठी या लिंकवर क्लिक करा."
+scam,Marathi,"तुमच्या आधार कार्डची पडताळणी बाकी आहे. खाते बंद होण्यापूर्वी हा फॉर्म भरा आणि OTP पाठवा."
+scam,Marathi,"तुमच्या खात्यात चुकून पैसे जमा झाले आहेत. ते परत मिळवण्यासाठी QR कोड स्कॅन करून पेमेंट करा."
+scam,Marathi,"तुमच्या नावावर नवीन SIM कार्ड सुरू झाले आहे. ते बंद करण्यासाठी लगेच हा नंबर डायल करा आणि माहिती द्या."
+scam,Marathi,"घरबसल्या डेटा एंट्रीचे काम मिळवा. नोकरी सुरू करण्यासाठी आधी प्रशिक्षण शुल्क भरा."
+scam,Hindi,"आपके नाम पर लॉटरी का इनाम निकला है। ₹25,000 पाने के लिए पहले प्रोसेसिंग फीस जमा करें।"
+scam,Hindi,"आपका बिजली कनेक्शन आज रात बंद कर दिया जाएगा। सप्लाई चालू रखने के लिए इस लिंक से तुरंत भुगतान करें।"
+scam,Hinglish,"Sir, aapka bank account suspicious activity ki wajah se freeze ho gaya hai. Unfreeze karne ke liye card number aur PIN bhejo."
+scam,Hinglish,"Aapke mobile number par special cashback approve hua hai. Amount receive karne ke liye QR code scan karke request accept karo."
+scam,English,"Your courier is on hold due to an unpaid customs fee. Pay immediately using this link to avoid return of the parcel."
+safe,Marathi,"माझ्या वीज बिलाची अंतिम तारीख पुढच्या आठवड्यात आहे. मी ते अधिकृत वेबसाइटवरून भरणार आहे."
+safe,Marathi,"माझ्या आधार कार्डमध्ये बदल करायचा असल्याने मी जवळच्या अधिकृत केंद्रात जाणार आहे."
+safe,Marathi,"मला अनोळखी नंबरवरून QR कोड आला आहे, त्यामुळे मी तो स्कॅन न करता मेसेज डिलीट केला."
+safe,Marathi,"नवीन नोकरीसाठी अर्ज करण्यापूर्वी मी कंपनीची माहिती आणि अधिकृत ईमेल तपासली."
+safe,Hindi,"मुझे बैंक से ट्रांजैक्शन अलर्ट मिला था। मैंने अपने बैंक के आधिकारिक ऐप में जाकर बैलेंस चेक किया।"
+safe,Hindi,"बिजली बिल जमा करने के बाद मुझे आधिकारिक रसीद मिल गई है।"
+safe,Hinglish,"Mujhe unknown number se cashback ka message aaya, lekin maine koi link open nahi kiya."
+safe,Hinglish,"Maine apne parcel ka status courier company ki official website par tracking ID se check kiya."
+safe,English,"My bank sent a transaction alert, and I verified the payment directly through its official mobile app."
+safe,English,"I applied for a job through the company's official careers page and did not pay any registration fee."		

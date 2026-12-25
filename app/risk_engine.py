@@ -240,3 +240,24 @@ def analyze(text):
         "model_score": round(model_score),
         "reasons": reasons,
     }
+def find_highlights(text):
+    """Return merged (start, end) spans of text that triggered a red-flag rule."""
+    is_warning = _matches(WARNING_PATTERNS, text)
+    spans = []
+    for rule in RULES:
+        if is_warning and rule["name"] == "otp_request":
+            continue
+        for pattern in rule["patterns"]:
+            for m in re.finditer(pattern, text, re.IGNORECASE):
+                if m.end() > m.start():
+                    spans.append((m.start(), m.end()))
+
+    # Merge overlapping spans
+    spans.sort()
+    merged = []
+    for start, end in spans:
+        if merged and start <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+        else:
+            merged.append((start, end))
+    return merged
