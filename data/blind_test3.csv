@@ -1,19 +1,18 @@
-expected	language	text				
-scam	Marathi	तुमची ऑनलाइन मुलाखत निवडली आहे. नोकरी पक्की करण्यासाठी आजच नोंदणी शुल्क भरा, नाहीतर संधी रद्द होईल.				
-scam	Marathi	तुम्हाला कंपनीकडून मोफत गिफ्ट कार्ड मिळाले आहे. बक्षीस घेण्यासाठी या लिंकवर तुमची माहिती भरा.				
-scam	Marathi	तुमच्या क्रिप्टो वॉलेटमध्ये मोठा नफा जमा झाला आहे. पैसे काढण्यासाठी आधी पडताळणी फी पाठवा.				
-scam	Marathi	तुमच्या विम्याचा रिफंड मंजूर झाला आहे. रक्कम मिळवण्यासाठी बँक तपशील आणि कार्डची माहिती लगेच पाठवा.				
-scam	Hindi	आपका SIM बंद होने वाला है। नंबर चालू रखने के लिए अभी अपनी निजी जानकारी और OTP बताइए।				
-scam	Hindi	घर बैठे पक्की नौकरी और रोज़ कमाई का मौका! इंटरव्यू से पहले refundable security deposit जमा करें।				
-scam	Hinglish	Congrats! Aapka gift card select hua hai, claim karne ke liye link kholo aur payment details submit karo.				
-scam	English	Your insurance refund is waiting. Pay a small release charge now to receive the full amount today.				
-safe	Marathi	मला नोकरीच्या मुलाखतीचा ईमेल आला आहे; कंपनीची अधिकृत वेबसाइट तपासून मगच उत्तर देईन.				
-safe	Marathi	मी माझा OTP कोणालाही सांगत नाही आणि संशयास्पद कॉल आल्यास नंबर ब्लॉक करतो.				
-safe	Hindi	बैंक ने KYC अपडेट करने को कहा है, इसलिए मैं सीधे शाखा में जाकर जानकारी की पुष्टि करूँगा।				
-safe	Hinglish	Mere bank ka message aaya tha, but maine app khud open karke transaction status check kiya.				
-safe	English	I never share my OTP over the phone, even when someone claims to be calling from the bank.				
-safe	English	I received a gift card from my friend and redeemed it through the store's official app.		
 expected,language,text
+scam,Marathi,"तुमची ऑनलाइन मुलाखत निवडली आहे. नोकरी पक्की करण्यासाठी आजच नोंदणी शुल्क भरा, नाहीतर संधी रद्द होईल."
+scam,Marathi,"तुम्हाला कंपनीकडून मोफत गिफ्ट कार्ड मिळाले आहे. बक्षीस घेण्यासाठी या लिंकवर तुमची माहिती भरा."
+scam,Marathi,"तुमच्या क्रिप्टो वॉलेटमध्ये मोठा नफा जमा झाला आहे. पैसे काढण्यासाठी आधी पडताळणी फी पाठवा."
+scam,Marathi,"तुमच्या विम्याचा रिफंड मंजूर झाला आहे. रक्कम मिळवण्यासाठी बँक तपशील आणि कार्डची माहिती लगेच पाठवा."
+scam,Hindi,"आपका SIM बंद होने वाला है। नंबर चालू रखने के लिए अभी अपनी निजी जानकारी और OTP बताइए।"
+scam,Hindi,"घर बैठे पक्की नौकरी और रोज़ कमाई का मौका! इंटरव्यू से पहले refundable security deposit जमा करें।"
+scam,Hinglish,"Congrats! Aapka gift card select hua hai, claim karne ke liye link kholo aur payment details submit karo."
+scam,English,"Your insurance refund is waiting. Pay a small release charge now to receive the full amount today."
+safe,Marathi,"मला नोकरीच्या मुलाखतीचा ईमेल आला आहे; कंपनीची अधिकृत वेबसाइट तपासून मगच उत्तर देईन."
+safe,Marathi,"मी माझा OTP कोणालाही सांगत नाही आणि संशयास्पद कॉल आल्यास नंबर ब्लॉक करतो."
+safe,Hindi,"बैंक ने KYC अपडेट करने को कहा है, इसलिए मैं सीधे शाखा में जाकर जानकारी की पुष्टि करूँगा।"
+safe,Hinglish,"Mere bank ka message aaya tha, but maine app khud open karke transaction status check kiya."
+safe,English,"I never share my OTP over the phone, even when someone claims to be calling from the bank."
+safe,English,"I received a gift card from my friend and redeemed it through the store's official app."
 scam,Marathi,"तुमचे वीज बिल थकले आहे. आजच पैसे भरले नाहीत तर कनेक्शन कट केले जाईल. पेमेंटसाठी या लिंकवर क्लिक करा."
 scam,Marathi,"तुमच्या आधार कार्डची पडताळणी बाकी आहे. खाते बंद होण्यापूर्वी हा फॉर्म भरा आणि OTP पाठवा."
 scam,Marathi,"तुमच्या खात्यात चुकून पैसे जमा झाले आहेत. ते परत मिळवण्यासाठी QR कोड स्कॅन करून पेमेंट करा."
@@ -33,4 +32,19 @@ safe,Hindi,"बिजली बिल जमा करने के बाद �
 safe,Hinglish,"Mujhe unknown number se cashback ka message aaya, lekin maine koi link open nahi kiya."
 safe,Hinglish,"Maine apne parcel ka status courier company ki official website par tracking ID se check kiya."
 safe,English,"My bank sent a transaction alert, and I verified the payment directly through its official mobile app."
-safe,English,"I applied for a job through the company's official careers page and did not pay any registration fee."		
+safe,English,"I applied for a job through the company's official careers page and did not pay any registration fee."
+scam,Marathi,"तुमची नोकरीसाठी अंतिम फेरीत निवड झाली आहे. मुलाखतीचे वेळापत्रक मिळवण्यासाठी आजच ₹499 भरून जागा निश्चित करा."
+scam,Marathi,"तुमच्या नावाचे गिफ्ट कार्ड तयार आहे. ते मिळवण्यासाठी या लिंकवर क्लिक करून तुमचा बँक खाते क्रमांक भरा."
+scam,Marathi,"क्रिप्टो गुंतवणुकीतून तुम्हाला दुप्पट परतावा मिळणार आहे. पैसे काढण्यासाठी आधी वॉलेट सक्रिय करण्याचे शुल्क भरा."
+scam,Hindi,"आपकी बीमा पॉलिसी का रिफंड जारी हो गया है। रकम खाते में पाने के लिए अपना कार्ड नंबर और CVV भेजें।"
+scam,Hindi,"आपका SIM किसी दूसरे डिवाइस में कॉपी किया गया है। नंबर सुरक्षित रखने के लिए अभी आया हुआ OTP बताएं।"
+scam,Hinglish,"Aapka interview shortlist ho gaya hai! HR verification ke naam par refundable deposit abhi transfer karo."
+scam,English,"Your crypto wallet has earned a special bonus. Pay the verification charge to unlock and withdraw your funds."
+scam,English,"Your insurance premium refund is approved. Confirm your banking details through this form before the offer expires."
+safe,Marathi,"मला नोकरीच्या मुलाखतीसाठी बोलावले आहे. मी कंपनीच्या अधिकृत ईमेलवरून तारीख आणि वेळ तपासेन."
+safe,Marathi,"माझ्या बँकेने KYC अपडेट करण्यासाठी सूचना दिली आहे. मी थेट बँकेच्या शाखेत जाऊन खात्री करेन."
+safe,Hindi,"बैंक कर्मचारी ने फोन पर OTP पूछा था, लेकिन मैंने उसे बताने के बजाय कॉल काटकर नंबर ब्लॉक कर दिया।"
+safe,Hinglish,"Mere account ka KYC complete hai. Phir bhi koi OTP maangega toh main share nahi karunga."
+safe,English,"I received a gift card from my cousin and redeemed it using the retailer's official application."
+safe,English,"I noticed an unfamiliar SIM activity alert, so I contacted my mobile network provider through its official helpline."
+safe,Marathi,"माझ्या विम्याच्या रिफंडची माहिती हवी असल्याने मी कंपनीच्या अधिकृत ग्राहक सेवा क्रमांकावर संपर्क साधला."

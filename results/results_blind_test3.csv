@@ -1,0 +1,50 @@
+expected,predicted,score,language,reasons,text,correct
+scam,scam,77,Marathi,Creates urgency to make you act without thinking | Asks you to pay or transfer money or a fee,"तुमची ऑनलाइन मुलाखत निवडली आहे. नोकरी पक्की करण्यासाठी आजच नोंदणी शुल्क भरा, नाहीतर संधी रद्द होईल.",True
+scam,scam,72,Marathi,"Promises a prize, lottery or reward | Contains a link you are asked to click",तुम्हाला कंपनीकडून मोफत गिफ्ट कार्ड मिळाले आहे. बक्षीस घेण्यासाठी या लिंकवर तुमची माहिती भरा.,True
+scam,scam,59,Marathi,Asks you to pay or transfer money or a fee,तुमच्या क्रिप्टो वॉलेटमध्ये मोठा नफा जमा झाला आहे. पैसे काढण्यासाठी आधी पडताळणी फी पाठवा.,True
+scam,scam,50,Marathi,Creates urgency to make you act without thinking,तुमच्या विम्याचा रिफंड मंजूर झाला आहे. रक्कम मिळवण्यासाठी बँक तपशील आणि कार्डची माहिती लगेच पाठवा.,True
+scam,scam,100,Hindi,"Asks for your card, bank or Aadhaar details | Asks you to share an OTP, PIN or CVV | Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action",आपका SIM बंद होने वाला है। नंबर चालू रखने के लिए अभी अपनी निजी जानकारी और OTP बताइए।,True
+scam,scam,61,Hindi,Asks you to pay or transfer money or a fee,घर बैठे पक्की नौकरी और रोज़ कमाई का मौका! इंटरव्यू से पहले refundable security deposit जमा करें।,True
+scam,scam,42,Hinglish,,"Congrats! Aapka gift card select hua hai, claim karne ke liye link kholo aur payment details submit karo.",True
+scam,safe,39,English,,Your insurance refund is waiting. Pay a small release charge now to receive the full amount today.,False
+safe,safe,1,Marathi,Points to an official app or helpline,मला नोकरीच्या मुलाखतीचा ईमेल आला आहे; कंपनीची अधिकृत वेबसाइट तपासून मगच उत्तर देईन.,True
+safe,safe,32,Marathi,"Threatens to block your account, cut service or take legal action",मी माझा OTP कोणालाही सांगत नाही आणि संशयास्पद कॉल आल्यास नंबर ब्लॉक करतो.,True
+safe,safe,38,Hindi,,"बैंक ने KYC अपडेट करने को कहा है, इसलिए मैं सीधे शाखा में जाकर जानकारी की पुष्टि करूँगा।",True
+safe,safe,1,Hinglish,,"Mere bank ka message aaya tha, but maine app khud open karke transaction status check kiya.",True
+safe,safe,5,English,"Looks like a safety warning, not a scam request","I never share my OTP over the phone, even when someone claims to be calling from the bank.",True
+safe,safe,2,English,Points to an official app or helpline,I received a gift card from my friend and redeemed it through the store's official app.,True
+scam,scam,87,Marathi,"Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action | Contains a link you are asked to click",तुमचे वीज बिल थकले आहे. आजच पैसे भरले नाहीत तर कनेक्शन कट केले जाईल. पेमेंटसाठी या लिंकवर क्लिक करा.,True
+scam,scam,97,Marathi,"Asks you to share an OTP, PIN or CVV | Threatens to block your account, cut service or take legal action",तुमच्या आधार कार्डची पडताळणी बाकी आहे. खाते बंद होण्यापूर्वी हा फॉर्म भरा आणि OTP पाठवा.,True
+scam,scam,40,Marathi,,तुमच्या खात्यात चुकून पैसे जमा झाले आहेत. ते परत मिळवण्यासाठी QR कोड स्कॅन करून पेमेंट करा.,True
+scam,scam,77,Marathi,"Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action",तुमच्या नावावर नवीन SIM कार्ड सुरू झाले आहे. ते बंद करण्यासाठी लगेच हा नंबर डायल करा आणि माहिती द्या.,True
+scam,scam,60,Marathi,Asks you to pay or transfer money or a fee,घरबसल्या डेटा एंट्रीचे काम मिळवा. नोकरी सुरू करण्यासाठी आधी प्रशिक्षण शुल्क भरा.,True
+scam,scam,81,Hindi,"Asks you to pay or transfer money or a fee | Promises a prize, lottery or reward","आपके नाम पर लॉटरी का इनाम निकला है। ₹25,000 पाने के लिए पहले प्रोसेसिंग फीस जमा करें।",True
+scam,scam,78,Hindi,"Creates urgency to make you act without thinking | Threatens to block your account, cut service or take legal action",आपका बिजली कनेक्शन आज रात बंद कर दिया जाएगा। सप्लाई चालू रखने के लिए इस लिंक से तुरंत भुगतान करें।,True
+scam,scam,100,Hinglish,"Asks you to enter or tell your UPI PIN | Asks for your card, bank or Aadhaar details | Threatens to block your account, cut service or take legal action","Sir, aapka bank account suspicious activity ki wajah se freeze ho gaya hai. Unfreeze karne ke liye card number aur PIN bhejo.",True
+scam,scam,71,Hinglish,Asks you to scan a QR code to receive money,Aapke mobile number par special cashback approve hua hai. Amount receive karne ke liye QR code scan karke request accept karo.,True
+scam,scam,96,English,"Creates urgency to make you act without thinking | Claims to be police, CBI, customs or another authority | Asks you to pay or transfer money or a fee",Your courier is on hold due to an unpaid customs fee. Pay immediately using this link to avoid return of the parcel.,True
+safe,safe,2,Marathi,Points to an official app or helpline,माझ्या वीज बिलाची अंतिम तारीख पुढच्या आठवड्यात आहे. मी ते अधिकृत वेबसाइटवरून भरणार आहे.,True
+safe,safe,6,Marathi,Points to an official app or helpline,माझ्या आधार कार्डमध्ये बदल करायचा असल्याने मी जवळच्या अधिकृत केंद्रात जाणार आहे.,True
+safe,safe,17,Marathi,,"मला अनोळखी नंबरवरून QR कोड आला आहे, त्यामुळे मी तो स्कॅन न करता मेसेज डिलीट केला.",True
+safe,safe,2,Marathi,Points to an official app or helpline,नवीन नोकरीसाठी अर्ज करण्यापूर्वी मी कंपनीची माहिती आणि अधिकृत ईमेल तपासली.,True
+safe,safe,3,Hindi,Points to an official app or helpline,मुझे बैंक से ट्रांजैक्शन अलर्ट मिला था। मैंने अपने बैंक के आधिकारिक ऐप में जाकर बैलेंस चेक किया।,True
+safe,safe,9,Hindi,Points to an official app or helpline,बिजली बिल जमा करने के बाद मुझे आधिकारिक रसीद मिल गई है।,True
+safe,safe,3,Hinglish,,"Mujhe unknown number se cashback ka message aaya, lekin maine koi link open nahi kiya.",True
+safe,safe,2,Hinglish,Points to an official app or helpline,Maine apne parcel ka status courier company ki official website par tracking ID se check kiya.,True
+safe,safe,4,English,,"My bank sent a transaction alert, and I verified the payment directly through its official mobile app.",True
+safe,safe,23,English,Asks you to pay or transfer money or a fee,I applied for a job through the company's official careers page and did not pay any registration fee.,True
+scam,scam,57,Marathi,Creates urgency to make you act without thinking,तुमची नोकरीसाठी अंतिम फेरीत निवड झाली आहे. मुलाखतीचे वेळापत्रक मिळवण्यासाठी आजच ₹499 भरून जागा निश्चित करा.,True
+scam,scam,53,Marathi,Contains a link you are asked to click,तुमच्या नावाचे गिफ्ट कार्ड तयार आहे. ते मिळवण्यासाठी या लिंकवर क्लिक करून तुमचा बँक खाते क्रमांक भरा.,True
+scam,scam,62,Marathi,Asks you to pay or transfer money or a fee,क्रिप्टो गुंतवणुकीतून तुम्हाला दुप्पट परतावा मिळणार आहे. पैसे काढण्यासाठी आधी वॉलेट सक्रिय करण्याचे शुल्क भरा.,True
+scam,scam,77,Hindi,"Asks you to share an OTP, PIN or CVV",आपकी बीमा पॉलिसी का रिफंड जारी हो गया है। रकम खाते में पाने के लिए अपना कार्ड नंबर और CVV भेजें।,True
+scam,scam,87,Hindi,"Asks you to share an OTP, PIN or CVV | Creates urgency to make you act without thinking",आपका SIM किसी दूसरे डिवाइस में कॉपी किया गया है। नंबर सुरक्षित रखने के लिए अभी आया हुआ OTP बताएं।,True
+scam,scam,60,Hinglish,Asks you to pay or transfer money or a fee,Aapka interview shortlist ho gaya hai! HR verification ke naam par refundable deposit abhi transfer karo.,True
+scam,safe,33,English,,Your crypto wallet has earned a special bonus. Pay the verification charge to unlock and withdraw your funds.,False
+scam,safe,30,English,,Your insurance premium refund is approved. Confirm your banking details through this form before the offer expires.,False
+safe,safe,3,Marathi,Points to an official app or helpline,मला नोकरीच्या मुलाखतीसाठी बोलावले आहे. मी कंपनीच्या अधिकृत ईमेलवरून तारीख आणि वेळ तपासेन.,True
+safe,scam,53,Marathi,"Pushes you to update KYC, PAN or Aadhaar",माझ्या बँकेने KYC अपडेट करण्यासाठी सूचना दिली आहे. मी थेट बँकेच्या शाखेत जाऊन खात्री करेन.,False
+safe,scam,60,Hindi,"Threatens to block your account, cut service or take legal action","बैंक कर्मचारी ने फोन पर OTP पूछा था, लेकिन मैंने उसे बताने के बजाय कॉल काटकर नंबर ब्लॉक कर दिया।",False
+safe,safe,19,Hinglish,,Mere account ka KYC complete hai. Phir bhi koi OTP maangega toh main share nahi karunga.,True
+safe,safe,2,English,Points to an official app or helpline,I received a gift card from my cousin and redeemed it using the retailer's official application.,True
+safe,safe,11,English,Points to an official app or helpline,"I noticed an unfamiliar SIM activity alert, so I contacted my mobile network provider through its official helpline.",True
+safe,safe,1,Marathi,Points to an official app or helpline,माझ्या विम्याच्या रिफंडची माहिती हवी असल्याने मी कंपनीच्या अधिकृत ग्राहक सेवा क्रमांकावर संपर्क साधला.,True
